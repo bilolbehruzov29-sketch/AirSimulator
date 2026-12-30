@@ -1,0 +1,47 @@
+﻿PARVOZ
+Откуда взяты данные игры и на каких условиях
+
+ДВИЖОК
+Parvoz uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+СПУТНИКОВЫЕ СНИМКИ ЗЕМЛИ
+EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017).
+Лицензия Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Изменения: цвет земли в игре подправлен, снимки обрезаны и пересчитаны под участки игры.
+
+КАРТА: ДОРОГИ, ВОДА, ДОМА, РУЛЁЖНЫЕ ДОРОЖКИ
+© участники OpenStreetMap, https://www.openstreetmap.org/copyright
+Лицензия Open Data Commons Open Database License (ODbL) 1.0. OpenFreeMap © OpenMapTiles Data from OpenStreetMap.
+Дома, дороги и вода в игре получены из этой карты и доступны на тех же условиях ODbL 1.0. Программа, которая их получает, лежит в папке RFSim/Content/Place открытым текстом.
+Высота домов, крыши, стены и деревья подбираются по стране и не повторяют настоящие здания.
+
+ВЫСОТЫ РЕЛЬЕФА
+Terrain Tiles (Mapzen, Tilezen, AWS Open Data). Источники:
+- United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+- Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.
+- ArcticDEM terrain data: DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736.
+- Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017.
+- Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich.
+- Canada terrain data contains information licensed under the Open Government Licence – Canada.
+- Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers.
+- Mexico terrain data source: INEGI, Continental relief, 2016.
+- New Zealand terrain data Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (All rights reserved).
+- Norway terrain data © Kartverket.
+- United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved.
+Подробнее: https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+АЭРОПОРТЫ И ПОЛОСЫ
+OurAirports, https://ourairports.com, общественное достояние. Положение полос уточнено по OpenStreetMap и снимкам.
+
+САМОЛЁТЫ И ВЕРТОЛЁТЫ
+39 самолётов построены для этой игры по открытым размерам.
+Внешний вид остальных машин: модели автора mgg8, https://airmuseums.co.uk, передал их в общественное достояние (Creative Commons CC0 1.0). Спасибо!
+Кабины, полёт, звук и движение деталей сделаны для этой игры. Вооружения в игре нет.
+Названия самолётов и производителей принадлежат их владельцам. Производители не участвовали в создании игры и не одобряли её.
+
+СТРОИТЕЛЬ НОВЫХ МЕСТ
+Node.js, лицензия MIT, полный текст в файле RFSim/Content/Place/NODE_LICENSE.txt
+earcut © Mapbox, лицензия ISC. Обвязка по образцу three.js, лицензия MIT.
+
+Игра не предназначена для настоящей навигации и обучения пилотов.
