@@ -1,8 +1,8 @@
-﻿PARVOZ
+﻿AIR SIMULATOR
 Откуда взяты данные игры и на каких условиях
 
 ДВИЖОК
-Parvoz uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Air Simulator uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
 
 СПУТНИКОВЫЕ СНИМКИ ЗЕМЛИ
@@ -36,7 +36,7 @@ OurAirports, https://ourairports.com, общественное достояни�
 
 САМОЛЁТЫ И ВЕРТОЛЁТЫ
 39 самолётов построены для этой игры по открытым размерам.
-Внешний вид остальных машин: модели автора mgg8, https://airmuseums.co.uk, передал их в общественное достояние (Creative Commons CC0 1.0). Спасибо!
+Внешний вид остальных самолётов и вертолётов: модели автора mgg8, https://airmuseums.co.uk, передал их в общественное достояние (Creative Commons CC0 1.0). Спасибо!
 Кабины, полёт, звук и движение деталей сделаны для этой игры. Вооружения в игре нет.
 Названия самолётов и производителей принадлежат их владельцам. Производители не участвовали в создании игры и не одобряли её.
 
