@@ -34,6 +34,21 @@ Terrain Tiles (Mapzen, Tilezen, AWS Open Data). Источники:
 АЭРОПОРТЫ И ПОЛОСЫ
 OurAirports, https://ourairports.com, общественное достояние. Положение полос уточнено по OpenStreetMap и снимкам.
 
+КАРТА МИРА В МЕНЮ
+Границы, страны, города и моря: Natural Earth, https://www.naturalearthdata.com, общественное достояние. Границы показаны условно.
+Снимок Земли: EOxCloudless, см. выше. При приближении карта докачивает подробные снимки с сервера EOX, это можно выключить в настройках.
+Русские названия стран: Unicode CLDR.
+
+ФОТОГРАФИИ И СПРАВОЧНЫЕ ДАННЫЕ
+Настоящие фотографии самолётов, вертолётов и аэропортов: Wikimedia Commons. Автор и лицензия каждого снимка показаны рядом с ним в игре, полный список лежит в файле RFSim/Content/UI/PHOTOS.txt.
+Характеристики, даты первых полётов и число построенных: Wikipedia и Wikidata. Ссылка на статью показана на странице самолёта.
+
+ШРИФТ И ЗНАЧКИ
+Roboto, © Google, Apache License 2.0. Текст: RFSim/Content/UI/fonts/Roboto-LICENSE.txt
+Droid Sans Fallback, © Google (Android Open Source Project), Apache License 2.0. Текст тот же
+Noto Naskh Arabic UI, © Google, SIL Open Font License 1.1. Текст: RFSim/Content/UI/fonts/Noto-LICENSE.txt
+Tabler Icons, Copyright (c) 2020-2026 Paweł Kuna, MIT License. Текст: RFSim/Content/UI/icons/LICENSE.txt
+
 САМОЛЁТЫ И ВЕРТОЛЁТЫ
 39 самолётов построены для этой игры по открытым размерам.
 Внешний вид остальных самолётов и вертолётов: модели автора mgg8, https://airmuseums.co.uk, передал их в общественное достояние (Creative Commons CC0 1.0). Спасибо!
